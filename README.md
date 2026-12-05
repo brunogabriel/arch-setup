@@ -48,7 +48,7 @@ node, bun, dotnet, flutter, java
 
 ### Extras
 
-bluetooth setup, firmware updates, kernel cleanup
+bluetooth setup, firmware updates, kernel cleanup, Omarchy GDK scale fix
 
 ## Project Structure
 
